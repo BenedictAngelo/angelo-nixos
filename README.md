@@ -233,4 +233,10 @@ Avoid printing real secret contents in terminal logs, screenshots, or support re
 
 ## License
 
-No license is declared in this repository. Add a license only after deciding how you want others to use, modify, and redistribute the project.
+This project is licensed under the MIT License.
+
+You are free to use, copy, modify, distribute, and adapt this configuration, provided that the original copyright notice and license are included in substantial copies of the software.
+
+See the LICENSE file for the full license text.
+
+Disclaimer: This configuration is provided "AS IS", without warranty of any kind. Always review hardware-specific settings, secrets configuration, and system modules before applying it to your machine.

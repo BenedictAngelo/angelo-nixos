@@ -10,7 +10,7 @@
   displayManager = "tui";
 
   #fish, zsh
-  shellChoice = "fish";
+  shellChoice = "";
 
   # Choose between noctalia-niri, noctalia-hyprland, or hyprland
   barChoice = "noctalia-niri";

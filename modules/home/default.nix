@@ -18,7 +18,7 @@
   shellModule =
     if shellChoice == "zsh"
     then ./zsh
-    else ./fish/fish.nix;
+    else ./fish;
 
   # -----------------------------
   # Terminal module
