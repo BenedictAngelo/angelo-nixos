@@ -2,9 +2,10 @@
   pkgs,
   lazyvim,
   ...
-}: {
+}:
+{
   #home.file.".config/nvim".source = self + /dotfiles/nvim;
-  imports = [lazyvim.homeManagerModules.default];
+  imports = [ lazyvim.homeManagerModules.default ];
 
   programs.vim = {
     enable = true;
