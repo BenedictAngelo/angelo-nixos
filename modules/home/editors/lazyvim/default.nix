@@ -290,7 +290,7 @@
             opts = {
               picker = {
                 hidden = true,
-                ignored = false,
+                ignored = true,
               },
             },
           },
