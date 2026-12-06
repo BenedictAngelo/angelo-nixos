@@ -1,4 +1,12 @@
-{pkgs, ...}: {
+{ pkgs, ... }:
+let
+  vars = import ../../hosts/${host}/variables.nix;
+
+  inherit (vars) shellChoice;
+
+  shellModule = if shellChoice == "zsh" then ./zsh else ./fish;
+in
+{
   programs.zed-editor = {
     enable = true;
 
@@ -94,11 +102,11 @@
 
       # Use system theme.
       /*
-      theme = {
-        mode = "system";
-        dark = "One Dark";
-        light = "One Light";
-      };
+        theme = {
+          mode = "system";
+          dark = "One Dark";
+          light = "One Light";
+        };
       */
 
       # Font
@@ -167,7 +175,7 @@
 
       terminal = {
         shell = {
-          program = "fish";
+          program = shellChoice;
         };
 
         font_family = "JetBrainsMono Nerd Font Mono";
