@@ -92,7 +92,7 @@
   consoleKeyMap = "us";
 
   # For hybrid support (Intel/NVIDIA Prime or AMD/NVIDIA)
-  # amdgpuID = "PCI:5:0:0";
+  amdgpuID = "PCI:5:0:0";
   intelID = "PCI:0:2:0";
   nvidiaID = "PCI:1:0:0";
 
