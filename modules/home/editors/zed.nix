@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ pkgs, host, ... }:
 let
   vars = import ../../hosts/${host}/variables.nix;
 
