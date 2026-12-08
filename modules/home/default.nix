@@ -92,7 +92,7 @@ in
     ./gtk.nix
     ./cli/lazygit.nix
     ./obs-studio.nix
-    ./editors/lazyvim.nix
+    ./editors/lazyvim
     ./editors/nano.nix
     ./editors/obsidian.nix
     ./editors/zed.nix
