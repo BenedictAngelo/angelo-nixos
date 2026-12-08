@@ -78,6 +78,26 @@
 
       popd > /dev/null
     }
+    # ---------------------------------------------
+    # NixOS test rebuild (dry build)
+    # ---------------------------------------------
+
+    test-rebuild() {
+      local HOST
+      HOST=$(hostname)
+
+      pushd "$HOME/angelo-nixos" > /dev/null || return 1
+
+      echo "🔍 Testing NixOS configuration for: $HOST"
+
+      if sudo nixos-rebuild dry-build --flake ".#$HOST"; then
+        echo "✅ Configuration test successful"
+      else
+        echo "❌ Configuration test failed"
+      fi
+
+      popd > /dev/null
+    }
 
     # ---------------------------------------------
     # NixOS rebuild

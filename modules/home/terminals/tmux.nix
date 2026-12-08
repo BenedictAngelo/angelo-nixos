@@ -1,16 +1,18 @@
 # Tmux is a terminal multiplexer that allows you to run multiple terminal sessions in a single window.
 { pkgs, host, ... }:
 let
-  vars = import ../../hosts/${host}/variables.nix;
+  vars = import ../../../hosts/${host}/variables.nix;
 
   inherit (vars) shellChoice;
+
+  shellPackage = if shellChoice == "zsh" then pkgs.zsh else pkgs.fish;
 
 in
 {
   programs.tmux = {
     enable = true;
     mouse = true;
-    shell = "${pkgs.shellChoice}/bin/${shellChoice}";
+    shell = "${shellPackage}/bin/${shellChoice}";
     prefix = "C-a";
     terminal = "tmux-256color";
     keyMode = "vi";

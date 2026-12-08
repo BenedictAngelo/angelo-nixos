@@ -1,6 +1,6 @@
 { pkgs, host, ... }:
 let
-  vars = import ../../hosts/${host}/variables.nix;
+  vars = import ../../../hosts/${host}/variables.nix;
 
   inherit (vars) shellChoice;
 
