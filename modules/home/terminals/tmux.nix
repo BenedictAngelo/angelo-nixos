@@ -1,9 +1,16 @@
 # Tmux is a terminal multiplexer that allows you to run multiple terminal sessions in a single window.
-{pkgs, ...}: {
+{ pkgs, ... }:
+let
+  vars = import ../../hosts/${host}/variables.nix;
+
+  inherit (vars) shellChoice;
+
+in
+{
   programs.tmux = {
     enable = true;
     mouse = true;
-    shell = "${pkgs.zsh}/bin/zsh";
+    shell = "${pkgs.shellChoice}/bin/${shellChoice}";
     prefix = "C-a";
     terminal = "tmux-256color";
     keyMode = "vi";
@@ -108,7 +115,7 @@
         -d "#{pane_current_path}" \
         -w 75% \
         -h 75% \
-        -E "zsh"
+        -E ${shellChoice}
 
       # Tokyonight Moon theme (from tmux.tony.conf)
       set -g status "on"

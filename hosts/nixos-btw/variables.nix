@@ -18,7 +18,6 @@
   # Emable/disable bundled applications
 
   vscodeEnable = false;
-  tmuxEnable = false;
 
   # kitty, ghostty, wezterm, alacritty
   terminalChoice = "ghostty";

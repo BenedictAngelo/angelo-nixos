@@ -5,7 +5,6 @@ let
   inherit (vars)
     shellChoice
     barChoice
-    tmuxEnable
     vscodeEnable
     terminalChoice
     helixEnable
@@ -73,8 +72,7 @@ let
         ]
       else
         [ ]
-    )
-    ++ (if tmuxEnable then [ ./terminals/tmux.nix ] else [ ]);
+    );
 in
 {
   imports = [
@@ -94,13 +92,14 @@ in
     ./gtk.nix
     ./cli/lazygit.nix
     ./obs-studio.nix
-    ./editors/lazyvim
+    ./editors/lazyvim.nix
     ./editors/nano.nix
     ./editors/obsidian.nix
     ./editors/zed.nix
     ./qt.nix
     ./swappy.nix
     ./tealdeer.nix
+    ./terminals/tmux.nix
     ./games/minecraft.nix
     ./virtmanager.nix
     ./xdg.nix
