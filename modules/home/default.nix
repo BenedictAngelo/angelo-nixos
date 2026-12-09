@@ -37,7 +37,6 @@ let
         ./hyprland
         ./noctalia/noctalia-hyprland.nix
         ./stylix.nix
-        ./scripts
         ./rofi
         ./wlogout
         ./swaync.nix
@@ -46,7 +45,6 @@ let
       [
         ./hyprland
         ./stylix.nix
-        ./scripts
         ./rofi
         ./wlogout
         ./swaync.nix
@@ -67,7 +65,6 @@ let
     ++ (
       if geminiEnable then
         [
-          ./scripts/gemini-cli.nix
           ./amfora.nix
         ]
       else
