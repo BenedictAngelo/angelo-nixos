@@ -484,7 +484,7 @@
         -- ============================================
         -- Change this whenever you want another theme
         -- ============================================
-        local theme = "gruvbox"
+        local theme = "tokyonight"
         -- local theme = "tokyonight" or "gruvbox"
 
         local background = get_noctalia_theme()
