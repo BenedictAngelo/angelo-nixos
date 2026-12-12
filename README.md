@@ -41,7 +41,8 @@ The modules contain additional optional configurations. A module's presence does
 │       ├── default.nix       # Host-specific imports
 │       ├── hardware.nix      # Generated hardware and filesystem settings
 │       ├── host-packages.nix # Host-specific packages and services
-│       └── variables.nix     # User and desktop configuration choices
+│       ├── variables.nix     # User and desktop configuration choices
+│       └── home-packages.nix # Home-specific packages and services
 ├── profiles/                 # Reusable hardware/system profiles
 ├── modules/
 │   ├── core/                 # Shared NixOS system modules

@@ -7,20 +7,18 @@
   lazyvim,
   unstable,
   ...
-}: let
+}:
+let
   vars = import ../../hosts/${host}/variables.nix;
 
-  inherit
-    (vars)
+  inherit (vars)
     gitUsername
     shellChoice
     ;
 
-  shellActive =
-    if shellChoice == "zsh"
-    then pkgs.zsh
-    else pkgs.fish;
-in {
+  shellActive = if shellChoice == "zsh" then pkgs.zsh else pkgs.fish;
+in
+{
   imports = [
     inputs.home-manager.nixosModules.home-manager
   ];
@@ -44,7 +42,10 @@ in {
     };
 
     users.${username} = {
-      imports = [./../home];
+      imports = [
+        ./../home
+        ./../../hosts/${host}/home-packages.nix
+      ];
 
       home = {
         inherit username;
@@ -78,5 +79,5 @@ in {
     ignoreShellProgramCheck = true;
   };
 
-  nix.settings.allowed-users = [username];
+  nix.settings.allowed-users = [ username ];
 }

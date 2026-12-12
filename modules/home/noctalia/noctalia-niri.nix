@@ -5,7 +5,7 @@
   pkgs,
   ...
 }: let
-  path = "~/angelo-nixos/wallpapers/";
+  path = "../../../wallpapers/";
 in {
   imports = [
     inputs.noctalia.homeModules.default
@@ -28,7 +28,7 @@ in {
         #directory_light = path_light;
         #directory_dark = path_dark;
         default = {
-          path = path + "/2b.jpg";
+          path = path + "nix-wallpaper.png";
         };
       };
       location = {

@@ -110,10 +110,8 @@ in {
       alejandra
       appimage-run
       brightnessctl
-      cliamp
       cliphist
       cmatrix
-      cowsay
       docker-compose
       duf
       eza
@@ -127,14 +125,11 @@ in {
       home-manager
       inxi
       killall
-      kew
       libdisplay-info
       libnotify
       libreoffice
       lm_sensors
-      lolcat
       mdcat
-      mpv
       ncdu
       nixfmt
       #onlyoffice-desktopeditors
@@ -142,10 +137,8 @@ in {
       pandoc
       pavucontrol
       pciutils
-      picard
       playerctl
       ripgrep
-      spotify
       sqlite
       socat
       unrar
@@ -154,7 +147,6 @@ in {
       upower
       v4l-utils
       wget
-      ytmdl
       python3
 
       # Pkgs for secrets

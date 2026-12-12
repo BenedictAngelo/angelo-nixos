@@ -97,7 +97,6 @@ in
     ./swappy.nix
     ./tealdeer.nix
     ./terminals/tmux.nix
-    ./games/minecraft.nix
     ./virtmanager.nix
     ./xdg.nix
     ./yazi
